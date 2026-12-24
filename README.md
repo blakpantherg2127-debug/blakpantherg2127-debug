@@ -19,7 +19,7 @@ Over half of annotated nuScenes objects have fewer than 5 LiDAR points. Range an
 
 ### Ranking and applied ML
 
-**[criteo-ctr-pipeline](https://github.com/blakpantherg2127-debug/criteo-ctr-pipeline)**  
+**CTR prediction pipeline** (private)  
 Click prediction on 45.8 million Criteo ad impressions, with chunked ingestion, feature hashing and log transforms. Logistic-regression baseline at 0.774 test AUC on 4.59M held-out impressions. DeepFM and DCNv2 are implemented and tested on synthetic data only.
 
 **MinneMUDAC 2025**  
