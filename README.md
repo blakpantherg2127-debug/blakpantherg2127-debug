@@ -1,8 +1,6 @@
 ## Dagmawi Guangul
 
-I'm an M.S. student in Artificial Intelligence at Minnesota State University, Mankato, in the combined BS/MS program. I build machine learning systems and measure whether they actually work: per-class and per-range failure analysis, honest baselines, and confidence intervals on the numbers I report. My work spans perception for autonomous driving, ranking models, 3D vision, data pipelines and product experimentation.
-
-I'm looking for Summer 2027 internships in machine learning, perception and data science.
+I'm an M.S. student in Artificial Intelligence at Minnesota State University, Mankato. I build machine learning systems and measure whether they actually work: per-class and per-range failure analysis, honest baselines, and confidence intervals on the numbers I report. My work spans perception for autonomous driving, ranking models, 3D vision, data pipelines and product experimentation.
 
 Feel free to contact me at **guanguldagmawi@gmail.com** (preferred) or dagmawiguangul@gmail.com.
 
@@ -21,11 +19,11 @@ Over half of annotated nuScenes objects have fewer than 5 LiDAR points. Range an
 
 ### Ranking and applied ML
 
-**CTR prediction pipeline** (private)  
-Criteo ad-click pipeline with feature hashing and log transforms. Logistic-regression baseline at 0.774 test AUC on 4.59M held-out impressions; DeepFM and DCNv2 ranking models built and tested on synthetic data, full Criteo runs in progress.
+**[criteo-ctr-pipeline](https://github.com/blakpantherg2127-debug/criteo-ctr-pipeline)**  
+Click prediction on 45.8 million Criteo ad impressions, with chunked ingestion, feature hashing and log transforms. Logistic-regression baseline at 0.774 test AUC on 4.59M held-out impressions. DeepFM and DCNv2 are implemented and tested on synthetic data only.
 
 **MinneMUDAC 2025**  
-Mentor-mentee match prediction for Big Brothers Big Sisters, combining an LSTM with few-shot LLM prompting; 6.7 RMSE.
+Mentor-mentee match prediction for Big Brothers Big Sisters, combining an LSTM with few-shot LLM prompting; 6.7-month RMSE.
 
 ### Data systems
 
